@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+dist/
+web/dist/
+*.local
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Env (keep example)
+.env*
+!.env.example
+
+# Local OpenCode config & agent skills (per MAPA: NOT committed)
+opencode.jsonc
+.opencode/
+.agents/
+.skills/
+
+# Local issues
+dev-docs/
+spec/
+.agents/
+skills-lock.json
+opencode.jsonc
+AGENTS.md
+.opencode/

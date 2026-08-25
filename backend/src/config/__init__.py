@@ -1,0 +1,1 @@
+# VGIAnalyzer configuration and settings.

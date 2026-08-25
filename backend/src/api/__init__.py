@@ -1,0 +1,1 @@
+# VGIAnalyzer FastAPI application.
