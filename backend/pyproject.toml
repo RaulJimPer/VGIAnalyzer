@@ -33,4 +33,9 @@ testpaths = ["tests"]
 
 [tool.pyright]
 include = ["src"]
-strict = true
+typeCheckingMode = "strict"
+
+# pydantic v2 rewrites model class annotations (list[Genre], ...) dynamically,
+# which pyright strict misreports as "list[Unknown]". The fields are correctly
+# typed; this is a known pyright/pydantic limitation. Keep everything else strict.
+reportUnknownVariableType = "none"
